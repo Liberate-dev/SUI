@@ -1,0 +1,3 @@
+export const DEVNET_COUNTER_PACKAGE_ID = "0xTODO";
+export const TESTNET_COUNTER_PACKAGE_ID = "0xb95fd9ee684b8ec2dc989d8d4fb64ddd426fc06bc23efdebc9ffc36200f58458";
+export const MAINNET_COUNTER_PACKAGE_ID = "0xTODO";
